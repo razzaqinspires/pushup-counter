@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "razzaq-pushup-counter-2025"
-version = "0.0.1"
+version = "0.0.2"
 authors = [
   { name="Arifi Razzaq", email="vr.zaq1@gmail.com" },
 ]
